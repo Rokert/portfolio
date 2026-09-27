@@ -42,6 +42,10 @@ const FRAME_CORNER_INSET_PX = 32;
 // explosion (a stable per-particle coin flip) — keeps both effects from
 // ever clearing out a clean hole. 0.7 = 70% stay put, 30% react.
 const STAYS_PUT_THRESHOLD = 0.7;
+// How far from the cursor particles dissolve / the real photo shows through.
+// Shared by the particle repulsion and the photo reveal — keep them equal so
+// "what scatters" always matches "what reveals".
+const HOVER_RADIUS = 0.32;
 
 interface ParticleData {
   positions: Float32Array;
@@ -282,7 +286,7 @@ function HologramPoints({
       const repulsion = select(
         staysPut,
         float(0),
-        smoothstep(float(0.0), float(0.22), dist).oneMinus()
+        smoothstep(float(0.0), float(HOVER_RADIUS), dist).oneMinus()
       );
       const pushDir = normalize(toMouse.add(vec2(0.0001, 0.0001)));
       // A little per-particle noise on the push direction so particles don't
@@ -345,7 +349,11 @@ function HologramPoints({
     const photoMaterial = new THREE.MeshBasicNodeMaterial();
     const photoTexNode = texture(photoTexture);
     photoMaterial.colorNode = photoTexNode.rgb;
-    const revealMouse = smoothstep(float(0.22), float(0.0), length(positionLocal.xy.sub(mouse)));
+    const revealMouse = smoothstep(
+      float(HOVER_RADIUS),
+      float(0.0),
+      length(positionLocal.xy.sub(mouse))
+    );
     const revealExplosion = smoothstep(
       float(0.5),
       float(0.0),
