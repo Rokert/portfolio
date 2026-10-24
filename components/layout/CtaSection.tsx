@@ -63,12 +63,21 @@ export function CtaSection() {
           viewport={{ once: true }}
           transition={{ duration: 0.5, delay: 0.17 }}
         >
-          <a
-            href="mailto:rokert34@gmail.com"
-            className="inline-block px-6 py-2.5 rounded-full bg-(--accent) text-black font-semibold text-sm hover:bg-(--accent)/90 transition-colors"
-          >
-            {t.contact}
-          </a>
+          <div className="flex flex-wrap items-center gap-3">
+            <a
+              href="mailto:rokert34@gmail.com"
+              className="inline-block px-6 py-2.5 rounded-full bg-(--accent) text-black font-semibold text-sm hover:bg-(--accent)/90 transition-colors"
+            >
+              {t.contact}
+            </a>
+            <a
+              href={t.cvHref}
+              download
+              className="inline-block px-6 py-2.5 rounded-full border border-(--border) font-semibold text-sm text-(--foreground)/70 hover:text-(--foreground) hover:border-(--foreground)/30 transition-colors"
+            >
+              {t.downloadCv}
+            </a>
+          </div>
         </motion.div>
 
         <motion.div

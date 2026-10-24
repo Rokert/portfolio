@@ -29,6 +29,8 @@ export const UI: Record<Lang, {
   // CTA
   ctaTitle: string;
   ctaSub: string;
+  downloadCv: string;
+  cvHref: string;
 }> = {
   ES: {
     badge:         "Medellín · Freelance, worldwide",
@@ -54,6 +56,8 @@ export const UI: Record<Lang, {
     expTitle:      "Donde he estado",
     ctaTitle:      "Construyamos algo.",
     ctaSub:        "Disponible para freelance, contratos y roles de producto.",
+    downloadCv:    "Descargar CV",
+    cvHref:        "/Julian-Munoz-CV-ES.pdf",
   },
   EN: {
     badge:         "Medellín · Freelance, worldwide",
@@ -79,5 +83,7 @@ export const UI: Record<Lang, {
     expTitle:      "Where I've been",
     ctaTitle:      "Let's ship something.",
     ctaSub:        "Open to freelance, contracts and product roles.",
+    downloadCv:    "Download CV",
+    cvHref:        "/Julian-Munoz-CV-EN.pdf",
   },
 };
