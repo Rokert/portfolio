@@ -2,6 +2,7 @@ import { Hero } from "@/components/layout/Hero";
 import { AboutSection } from "@/components/layout/AboutSection";
 import { ExperienceSection } from "@/components/layout/ExperienceSection";
 import { ProjectsGrid } from "@/components/layout/ProjectsGrid";
+import { SimulatorsSection } from "@/components/layout/SimulatorsSection";
 import { OtherProjectsSection } from "@/components/layout/OtherProjectsSection";
 import { CapabilitiesSection } from "@/components/layout/CapabilitiesSection";
 import { ClientsStrip } from "@/components/layout/ClientsStrip";
@@ -15,6 +16,7 @@ export default function Home() {
       <AboutSection />
       <ExperienceSection />
       <ProjectsGrid />
+      <SimulatorsSection />
       <OtherProjectsSection />
       <CapabilitiesSection />
       <ClientsStrip />

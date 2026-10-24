@@ -183,6 +183,7 @@ export interface OtherProject {
   shortDescEN: string;
   tags: Tag[];
   url?: string;
+  videoUrl?: string;
 }
 
 export const medeaProjects: OtherProject[] = [
@@ -221,5 +222,64 @@ export const medeaProjects: OtherProject[] = [
     shortDescEN: "VR simulation for meat cutting and hygienic handling training.",
     tags: ["Unity", "C#", "VR"],
     url: "https://medeainteractiva.com/web/portafolio/capacitacion-para-cortes-y-manejo-de-carnes-con-realidad-virtual/",
+    videoUrl: "https://youtu.be/bQNOgGfXLNw",
+  },
+];
+
+export interface Simulator {
+  id: string;
+  youtubeId: string;
+  title: string;
+  titleEN: string;
+  desc: string;
+  descEN: string;
+  tags: Tag[];
+}
+
+export const simulators: Simulator[] = [
+  {
+    id: "sim-a320",
+    youtubeId: "iyuaHZcmpUA",
+    title: "Incendio en cabina · Airbus A320",
+    titleEN: "Cabin fire · Airbus A320",
+    desc: "Entrenamiento de respuesta a incendio en cabina de un A320.",
+    descEN: "Cabin fire response training inside an A320.",
+    tags: ["Unity", "C#", "VR"],
+  },
+  {
+    id: "sim-conduccion",
+    youtubeId: "zDE3A-Chq-g",
+    title: "Simulador de conducción",
+    titleEN: "Driving simulator",
+    desc: "Simulador de conducción en realidad virtual.",
+    descEN: "Virtual reality driving simulator.",
+    tags: ["Unity", "C#", "VR"],
+  },
+  {
+    id: "sim-industrial",
+    youtubeId: "SpIV9nrhhMw",
+    title: "Simulación industrial",
+    titleEN: "Industrial simulation",
+    desc: "Entrenamiento en VR para entornos industriales.",
+    descEN: "VR training for industrial environments.",
+    tags: ["Unity", "C#", "VR"],
+  },
+  {
+    id: "sim-novaventa",
+    youtubeId: "fH6NihMny70",
+    title: "Novaventa",
+    titleEN: "Novaventa",
+    desc: "Experiencia de realidad virtual para Novaventa.",
+    descEN: "Virtual reality experience for Novaventa.",
+    tags: ["Unity", "C#", "VR"],
+  },
+  {
+    id: "sim-carnes",
+    youtubeId: "bQNOgGfXLNw",
+    title: "Corte de carnes",
+    titleEN: "Meat cutting",
+    desc: "Entrenamiento VR en corte y manejo higiénico de carnes.",
+    descEN: "VR training for meat cutting and hygienic handling.",
+    tags: ["Unity", "C#", "VR"],
   },
 ];

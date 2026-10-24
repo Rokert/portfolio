@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ExternalLink } from "lucide-react";
+import { ExternalLink, Play } from "lucide-react";
 import { medeaProjects } from "@/lib/projects";
 import { useLang } from "@/context/LanguageContext";
 
@@ -62,21 +62,33 @@ export function OtherProjectsSection() {
               ))}
             </div>
 
-            {/* Link */}
-            {project.url ? (
-              <a
-                href={project.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                onClick={(e) => e.stopPropagation()}
-                className="text-(--foreground)/25 hover:text-(--accent) transition-colors shrink-0"
-                aria-label={`Ver ${project.title}`}
-              >
-                <ExternalLink size={14} />
-              </a>
-            ) : (
-              <span className="w-[14px]" />
-            )}
+            {/* Links */}
+            <div className="flex items-center gap-3 shrink-0">
+              {project.videoUrl && (
+                <a
+                  href={project.videoUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-(--foreground)/25 hover:text-(--accent) transition-colors"
+                  aria-label={`Video ${project.title}`}
+                >
+                  <Play size={14} />
+                </a>
+              )}
+              {project.url ? (
+                <a
+                  href={project.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-(--foreground)/25 hover:text-(--accent) transition-colors"
+                  aria-label={`Ver ${project.title}`}
+                >
+                  <ExternalLink size={14} />
+                </a>
+              ) : (
+                <span className="w-[14px]" />
+              )}
+            </div>
           </motion.div>
         ))}
       </div>
