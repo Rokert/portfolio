@@ -34,7 +34,7 @@ export const UI: Record<Lang, {
 }> = {
   ES: {
     badge:         "Medellín · Freelance, worldwide",
-    tagline:       "Desarrollo juegos, motores 3D en el navegador y productos digitales que viven en el cruce entre código y experiencia visual.",
+    tagline:       "Desarrollo videojuegos, experiencias XR (VR, AR y MR) y productos web full-stack con Unity, C#, React, Next.js y Three.js.",
     contact:       "Contactar",
     viewProjects:  "Ver proyectos ↓",
     projectsTitle: "Proyectos",
@@ -45,7 +45,7 @@ export const UI: Record<Lang, {
     visitSite:     "Ver sitio",
     loadingDemo:   "Cargando demo…",
     demoPending:   "Demo en construcción",
-    footer:        "Julian · Senior XR & Game Developer",
+    footer:        "Julian · Senior Interactive Developer",
     aboutLabel:    "Sobre mí",
     aboutStatement:"Construyo cosas que viven en el límite de lo que browsers, engines y dispositivos pueden hacer.",
     aboutBio:      "Empecé haciendo videojuegos en 2014 y nunca paré. Ocho años en Medea Interactiva — VR, AR y serious games para empresas. Luego Makata Studio, donde el stack se amplió: WebGPU, React Three Fiber, Three.js, iOS, e-commerce headless y herramientas creativas. Sigo escribiendo código todos los días.",
@@ -61,7 +61,7 @@ export const UI: Record<Lang, {
   },
   EN: {
     badge:         "Medellín · Freelance, worldwide",
-    tagline:       "I build games, browser 3D engines and digital products at the intersection of code and visual experience.",
+    tagline:       "I build games, XR experiences (VR, AR and MR) and full-stack web products with Unity, C#, React, Next.js and Three.js.",
     contact:       "Contact",
     viewProjects:  "View projects ↓",
     projectsTitle: "Projects",
@@ -72,7 +72,7 @@ export const UI: Record<Lang, {
     visitSite:     "Visit site",
     loadingDemo:   "Loading demo…",
     demoPending:   "Demo coming soon",
-    footer:        "Julian · Senior XR & Game Developer",
+    footer:        "Julian · Senior Interactive Developer",
     aboutLabel:    "About",
     aboutStatement:"I build things that live at the edge of what browsers, engines and devices can do.",
     aboutBio:      "Started making video games in 2014 and never stopped. Eight years at Medea Interactiva — VR, AR and serious games for corporate clients. Then Makata Studio, where the stack grew: WebGPU, React Three Fiber, Three.js, iOS, headless e-commerce and creative tools. Still writing code every day.",

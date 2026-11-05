@@ -8,10 +8,10 @@ interface LanguageContextValue {
   setLang: (l: Lang) => void;
 }
 
-const LanguageContext = createContext<LanguageContextValue>({ lang: "ES", setLang: () => {} });
+const LanguageContext = createContext<LanguageContextValue>({ lang: "EN", setLang: () => {} });
 
 export function LanguageProvider({ children }: { children: React.ReactNode }) {
-  const [lang, setLang] = useState<Lang>("ES");
+  const [lang, setLang] = useState<Lang>("EN");
   return (
     <LanguageContext.Provider value={{ lang, setLang }}>
       {children}
