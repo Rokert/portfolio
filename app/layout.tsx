@@ -14,9 +14,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Julian — Game Dev / Creative Developer",
+  title: "Julian — Senior XR & Game Developer | Unity · C# · VR/AR · Meta Quest | WebGPU & Three.js",
   description:
-    "Portfolio de Julian, Game Dev y Creative Developer en Makata Studio. Proyectos de WebGPU, Three.js, Unity, iOS, e-commerce y herramientas creativas.",
+    "Portfolio de Julian, Senior XR & Game Developer: Unity, C#, VR/AR, Meta Quest, WebGPU y Three.js. Proyectos de WebGPU, Three.js, Unity, iOS, e-commerce y herramientas creativas.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

@@ -104,10 +104,19 @@ export function Hero() {
           transition={{ duration: 0.7, delay: 0.1, ease: [0.25, 0.1, 0.25, 1] }}
           className="text-5xl md:text-6xl lg:text-7xl font-bold leading-[1.05] tracking-tight"
         >
-          Game Dev &amp;
+          Senior <span className="text-(--accent)">XR</span> &amp;
           <br />
-          <span className="text-(--accent)">Creative</span> Dev
+          Game Developer
         </motion.h1>
+
+        <motion.p
+          initial={{ opacity: 0, y: 16 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: 0.15, ease: [0.25, 0.1, 0.25, 1] }}
+          className="font-mono text-[11px] md:text-xs text-(--accent) uppercase tracking-[0.15em] -mt-2"
+        >
+          Unity · C# · VR/AR · Meta Quest | WebGPU &amp; Three.js
+        </motion.p>
 
         <motion.p
           initial={{ opacity: 0, y: 16 }}
