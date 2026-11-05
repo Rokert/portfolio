@@ -101,16 +101,18 @@ export function PersonalProjectsSection() {
                     {en ? p.playLabelEN : p.playLabel}
                   </a>
                 )}
-                <a
-                  href={p.repo}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-(--foreground)/60 hover:text-(--accent) transition-colors"
-                >
-                  <GitHubIcon />
-                  {en ? "Source code" : "Código fuente"}
-                  <ExternalLink size={11} />
-                </a>
+                {p.repo && (
+                  <a
+                    href={p.repo}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 text-(--foreground)/60 hover:text-(--accent) transition-colors"
+                  >
+                    <GitHubIcon />
+                    {en ? "Source code" : "Código fuente"}
+                    <ExternalLink size={11} />
+                  </a>
+                )}
               </div>
             </div>
           </motion.article>

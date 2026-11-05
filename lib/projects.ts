@@ -4,7 +4,7 @@ export type Tag =
   | "Unity" | "C#" | "Node.js" | "Shopify" | "Remix" | "Sanity" | "GraphQL"
   | "Zustand" | "Tailwind" | "Vercel" | "ShaderLab" | "Framer" | "SceneKit"
   | "VR" | "AR" | "Gamification" | "Flutter" | "PHP"
-  | "URP" | "WebGL" | "Android" | "UPM" | "Open Source";
+  | "URP" | "WebGL" | "Android" | "UPM" | "Open Source" | "Meta Quest" | "OpenXR";
 
 export type DemoType = "3d" | "video" | "interactive" | "shader" | "screenshot";
 
@@ -293,7 +293,7 @@ export interface PersonalProject {
   desc: string;
   descEN: string;
   tags: Tag[];
-  repo: string;
+  repo?: string;
   image?: string;
   play?: string;
   playLabel?: string;
@@ -301,6 +301,15 @@ export interface PersonalProject {
 }
 
 export const personalProjects: PersonalProject[] = [
+  {
+    id: "bat-experience-vr",
+    title: "Bat Experience VR",
+    status: "Proyecto personal · 2022 – actualidad",
+    statusEN: "Personal project · 2022 – present",
+    desc: "Experiencia de realidad virtual para Meta Quest sobre la polinización de agaves por murciélagos. Programé todas las mecánicas: vuelo, sistema de polinización y VFX. Primera versión entre 2023 y 2024, con actualizaciones periódicas.",
+    descEN: "Virtual reality experience for Meta Quest about agave pollination by bats. I programmed every mechanic: flight, the pollination system and VFX. First version completed between 2023 and 2024, with periodic updates since.",
+    tags: ["Unity", "C#", "VR", "Meta Quest", "OpenXR"],
+  },
   {
     id: "echocave",
     title: "EchoCave",
