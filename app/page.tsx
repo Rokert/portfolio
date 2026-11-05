@@ -3,6 +3,7 @@ import { AboutSection } from "@/components/layout/AboutSection";
 import { ExperienceSection } from "@/components/layout/ExperienceSection";
 import { ProjectsGrid } from "@/components/layout/ProjectsGrid";
 import { SimulatorsSection } from "@/components/layout/SimulatorsSection";
+import { PersonalProjectsSection } from "@/components/layout/PersonalProjectsSection";
 import { OtherProjectsSection } from "@/components/layout/OtherProjectsSection";
 import { CapabilitiesSection } from "@/components/layout/CapabilitiesSection";
 import { ClientsStrip } from "@/components/layout/ClientsStrip";
@@ -17,6 +18,7 @@ export default function Home() {
       <ExperienceSection />
       <ProjectsGrid />
       <SimulatorsSection />
+      <PersonalProjectsSection />
       <OtherProjectsSection />
       <CapabilitiesSection />
       <ClientsStrip />

@@ -3,7 +3,8 @@ export type Tag =
   | "GSAP" | "Framer Motion" | "Supabase" | "WebCodecs" | "Swift" | "SwiftUI"
   | "Unity" | "C#" | "Node.js" | "Shopify" | "Remix" | "Sanity" | "GraphQL"
   | "Zustand" | "Tailwind" | "Vercel" | "ShaderLab" | "Framer" | "SceneKit"
-  | "VR" | "AR" | "Gamification" | "Flutter" | "PHP";
+  | "VR" | "AR" | "Gamification" | "Flutter" | "PHP"
+  | "URP" | "WebGL" | "Android" | "UPM" | "Open Source";
 
 export type DemoType = "3d" | "video" | "interactive" | "shader" | "screenshot";
 
@@ -281,5 +282,47 @@ export const simulators: Simulator[] = [
     desc: "Entrenamiento VR en corte y manejo higiénico de carnes.",
     descEN: "VR training for meat cutting and hygienic handling.",
     tags: ["Unity", "C#", "VR"],
+  },
+];
+
+export interface PersonalProject {
+  id: string;
+  title: string;
+  status: string;
+  statusEN: string;
+  desc: string;
+  descEN: string;
+  tags: Tag[];
+  repo: string;
+  image?: string;
+  play?: string;
+  playLabel?: string;
+  playLabelEN?: string;
+}
+
+export const personalProjects: PersonalProject[] = [
+  {
+    id: "echocave",
+    title: "EchoCave",
+    status: "En desarrollo · jugable",
+    statusEN: "In development · playable",
+    desc: "Puzzle de cuadrícula para WebGL y Android: toca un murciélago y vuela en línea recta; si otro le bloquea el paso, rebota y pierdes el movimiento. Algunos están en la sombra y se revelan con pings de eco. 10 niveles, tutorial, progreso guardado y lógica de juego en C# puro con tests.",
+    descEN: "Grid puzzle for WebGL and Android: tap a bat and it flies in a straight line; if another blocks the way it bounces back and the move is spent. Some bats hide in the shadow and are revealed with echo pings. 10 levels, tutorial, saved progress and game rules in pure, tested C#.",
+    tags: ["Unity", "C#", "URP", "WebGL", "Android"],
+    repo: "https://github.com/Rokert/EchoCave",
+    image: "/projects/echocave-gameplay.jpg",
+    play: "https://rokert.itch.io/echocave",
+    playLabel: "Jugar en itch.io",
+    playLabelEN: "Play on itch.io",
+  },
+  {
+    id: "rokertcore",
+    title: "RokertCore",
+    status: "Open source · MIT",
+    statusEN: "Open source · MIT",
+    desc: "Paquete UPM con patrones reutilizables para juegos: service locator, event bus sin alocaciones, máquina de estados, comandos con undo/redo y object pool. El núcleo no depende de Unity y tiene tests EditMode. Lo usa EchoCave.",
+    descEN: "UPM package of reusable game patterns: service locator, allocation-free event bus, state machine, undoable commands and object pool. The core has no Unity dependency and ships with EditMode tests. Used by EchoCave.",
+    tags: ["Unity", "C#", "UPM", "Open Source"],
+    repo: "https://github.com/Rokert/RokertCore",
   },
 ];
