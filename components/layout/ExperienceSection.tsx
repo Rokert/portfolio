@@ -4,7 +4,6 @@ import { motion } from "framer-motion";
 import { useLang } from "@/context/LanguageContext";
 import { UI } from "@/lib/i18n";
 
-// TODO: confirm years and role at Medea Interactiva
 const EXPERIENCE = [
   {
     years: "2022 – 2026",
@@ -19,9 +18,9 @@ const EXPERIENCE = [
   },
   {
     years: "2014 – 2022",
-    roleES: "Desarrollador de Contenidos Virtuales y Videojuegos",
-    roleEN: "Virtual Content & Video Game Developer",
-    company: "Medea Interactiva · Medellín",
+    roleES: "Desarrollador de Videojuegos y Contenidos Virtuales",
+    roleEN: "Video Game & Virtual Content Developer",
+    company: "Medea Interactiva · Envigado",
     descES:
       "Desarrollé videojuegos, experiencias VR/AR y metaversos interactivos para e-learning corporativo. Proyectos para más de 30 clientes incluyendo Bancolombia y Protección.",
     descEN:
